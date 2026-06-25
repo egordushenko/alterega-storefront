@@ -55,3 +55,9 @@ flowchart TB
     Hero --> Motion[Framer Motion]
     Hero --> Three[Three.js / R3F]
 ```
+
+## License
+
+This repository is source-available for portfolio review only. It is not open source.
+
+See [LICENSE](./LICENSE).
