@@ -1,0 +1,28 @@
+{
+  "Common": {
+    "availableLanguages": "Verfügbare Sprachen",
+    "currentLanguage": "Aktuelle Sprache {language}",
+    "closeModal": "Modal schließen",
+    "productCardCta": "GET [>]",
+    "newRelease": "NEW RELEASE",
+    "localeName": {
+      "ru": "Russisch",
+      "en": "Englisch",
+      "de": "Deutsch",
+      "fr": "Französisch",
+      "es": "Spanisch",
+      "pt": "Portugiesisch",
+      "kz": "Kasachisch"
+    },
+    "footer": {
+      "brand": "Alterega Store",
+      "telegramBot": "Telegram-Bot /",
+      "telegramChannel": "Telegram-Kanal /",
+      "youtubeChannel": "YouTube-Kanal",
+      "seller": "Selbstständiger Dushchenko E.V.",
+      "inn": "Steuer-ID: 615422982815",
+      "offer": "Angebot",
+      "privacy": "Datenschutzerklärung"
+    }
+  }
+}

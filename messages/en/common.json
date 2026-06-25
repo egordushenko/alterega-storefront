@@ -1,0 +1,28 @@
+{
+  "Common": {
+    "availableLanguages": "Available languages",
+    "currentLanguage": "Current language {language}",
+    "closeModal": "Close modal",
+    "productCardCta": "GET [>]",
+    "newRelease": "NEW RELEASE",
+    "localeName": {
+      "ru": "Russian",
+      "en": "English",
+      "de": "German",
+      "fr": "French",
+      "es": "Spanish",
+      "pt": "Portuguese",
+      "kz": "Kazakh"
+    },
+    "footer": {
+      "brand": "Alterega Store",
+      "telegramBot": "Telegram bot /",
+      "telegramChannel": "Telegram channel /",
+      "youtubeChannel": "YouTube channel",
+      "seller": "Self-employed Dushchenko E.V.",
+      "inn": "TIN: 615422982815",
+      "offer": "Offer",
+      "privacy": "Privacy policy"
+    }
+  }
+}

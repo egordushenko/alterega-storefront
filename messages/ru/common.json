@@ -1,0 +1,28 @@
+{
+  "Common": {
+    "availableLanguages": "Available languages",
+    "currentLanguage": "Current language {language}",
+    "closeModal": "Закрыть модальное окно",
+    "productCardCta": "GET [>]",
+    "newRelease": "NEW RELEASE",
+    "localeName": {
+      "ru": "Russian",
+      "en": "English",
+      "de": "German",
+      "fr": "French",
+      "es": "Spanish",
+      "pt": "Portuguese",
+      "kz": "Kazakh"
+    },
+    "footer": {
+      "brand": "Alterega Store",
+      "telegramBot": "Телеграм-бот /",
+      "telegramChannel": "Телеграм-канал /",
+      "youtubeChannel": "YOUTUBE Канал",
+      "seller": "Самозанятый Дущенко Е.В.",
+      "inn": "ИНН: 615422982815",
+      "offer": "Оферта",
+      "privacy": "Политика конфиденциальности"
+    }
+  }
+}

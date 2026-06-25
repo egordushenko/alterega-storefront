@@ -1,0 +1,195 @@
+{
+  "Modals": {
+    "Products": {
+      "aegacut": {
+        "title": "AEGACUT"
+      },
+      "aegasync": {
+        "title": "AEGA SYNC",
+        "subtitle": "Синхронизирует структуру проекта с диском. Новые файлы, папки и переименования — без ручного контроля.",
+        "trialNote": "Открытое бета-тестирование",
+        "platformNote": "Для Windows",
+        "description": "AEGA Sync — утилита синхронизации для Premiere Pro и After Effects. Вы указываете рабочую директорию, нажимаете Start — и изменения на диске автоматически отражаются в проекте: импорт медиа, создание папок, вложенная структура папок, удаление и переименование. Если медиа уже добавлено, повторного импорта не происходит.",
+        "trialDownloadLabel": "СКОРО",
+        "trialDownloadUrl": null,
+        "downloadLabel": "Скачать",
+        "purchaseOptions": [
+          {
+            "title": "Premiere Pro",
+            "badge": "Pr",
+            "checkoutProductCode": "aegasync_premiere",
+            "price": "890 ₽",
+            "cta": "Купить Premiere",
+            "description": "AEGA Sync для Premiere Pro. Бессрочная лицензия."
+          },
+          {
+            "title": "After Effects",
+            "badge": "Ae",
+            "checkoutProductCode": "aegasync_aftereffects",
+            "price": "890 ₽",
+            "cta": "Купить After Effects",
+            "description": "AEGA Sync для After Effects. Бессрочная лицензия."
+          },
+          {
+            "title": "Premiere Pro + After Effects",
+            "badge": "Pr + Ae",
+            "checkoutProductCode": "aegasync_bundle",
+            "price": "1290 ₽",
+            "cta": "Купить комплект",
+            "description": "Обе версии в одной покупке. Один ключ работает в Premiere Pro и After Effects. Бессрочно."
+          }
+        ],
+        "price": "от 890 ₽",
+        "cta": "КУПИТЬ"
+      },
+      "panel": {
+        "title": "AEGA PANEL",
+        "trialNote": "Пробный период 3 дня",
+        "trialDownloadLabel": null,
+        "trialDownloadUrl": null,
+        "downloadLabel": "Скачать",
+        "downloadOptions": [
+          {
+            "label": ".exe установщик",
+            "url": null,
+            "badge": "Windows",
+            "description": "Устанавливает плагин автоматически. Внимание: Windows может показать предупреждение о несертифицированном плагине: нажмите \"Подробнее\", затем \"Выполнить в любом случае\"."
+          },
+          {
+            "label": ".zip архив",
+            "url": null,
+            "badge": "ZIP",
+            "description": "Позволяет прозрачно и самостоятельно установить плагин и избежать уведомлений безопасности Windows. Инструкция по установке приложена к архиву.",
+            "verificationLabel": "Проверка архива на VirusTotal",
+            "verificationUrl": null,
+            "verificationImageSrc": "/aegapanel_virustotal_2_0_0.png"
+          }
+        ],
+        "price": "от 500 ₽",
+        "cta": "Купить",
+        "purchaseFootnote": "Платежи по ключу суммируются. Когда баланс достигает 3000 ₽, ключ становится бессрочным.",
+        "ctaSecondary": "Пополнить APAN-ключ",
+        "ctaSecondaryUrl": null
+      }
+    },
+    "Ui": {
+      "closeModal": "Закрыть модальное окно",
+      "aegacut": {
+        "accessMode": "Режим доступа",
+        "newLicense": "Новая лицензия",
+        "renewLicense": "Продление",
+        "renewInputPlaceholder": "ACUT-XXXX-XXXX-XXXX",
+        "renewButtonFallback": "Продлить доступ",
+        "termSelector": "Тариф доступа",
+        "buyAction": "ОФОРМИТЬ",
+        "renewAction": "ПРОДЛИТЬ",
+        "trialHelper": "7-дневный trial запускается внутри панели после установки. Plugin для Premiere Pro и Desktop входят в доступ.",
+        "renewHelper": "Продление добавит срок к текущей лицензии без переустановки и без потери доступа.",
+        "renewInputHint": "Используйте текущий ключ AEGACut из письма или предыдущей выдачи после оплаты.",
+        "renewKeyRequired": "Введите ключ лицензии",
+        "renewKeyInvalid": "Ключ должен быть в формате ACUT-XXXX-XXXX-XXXX",
+        "renewSessionFailed": "Не удалось подготовить оплату. Попробуйте снова.",
+        "effectiveMonthly": "{price} ₽ / мес",
+        "savings": "Экономия ~{percent}%",
+        "lifetimeNote": "Пожизненный доступ ко всем будущим обновлениям и приоритетной поддержке.",
+        "badges": {
+          "m1": "СТАРТ",
+          "m3": "БАЗА",
+          "m6": "ОПТИМУМ",
+          "m12": "МАКС. ВЫГОДА"
+        },
+        "suffixLabels": {
+          "m1": "/ месяц",
+          "m3": "/ 3 месяца",
+          "m6": "/ 6 месяцев",
+          "m12": "/ 12 месяцев",
+          "lifetime": "/ навсегда"
+        },
+        "titles": {
+          "m1": "1 месяц",
+          "m3": "3 месяца",
+          "m6": "6 месяцев",
+          "m12": "12 месяцев",
+          "lifetime": "Пожизненно"
+        },
+        "shortLabels": {
+          "m1": "1 мес",
+          "m3": "3 мес",
+          "m6": "6 мес",
+          "m12": "12 мес",
+          "lifetime": "Lifetime"
+        },
+        "captions": {
+          "single": "месяц",
+          "multi": "месяца"
+        },
+        "checkout": {
+          "eyebrow": "Оплата AEGACut",
+          "title": "Выберите способ оплаты",
+          "back": "Назад на сайт",
+          "emailLabel": "Email",
+          "emailPlaceholder": "name@example.com",
+          "emailError": "Укажите корректный email",
+          "providerError": "Не удалось открыть localProviderB.top. Попробуйте другой email.",
+          "providers": {
+            "localProviderA": {
+              "caption": "RUB",
+              "note": "Основной способ оплаты в рублях",
+              "cta": "Оплатить через localProviderA"
+            },
+            "localProviderB": {
+              "caption": "USD / EUR",
+              "note": "Международная оплата через localProviderB.top",
+              "cta": "Оплатить через localProviderB.top",
+              "loadingLabel": "Готовим оплату",
+              "redirectingLabel": "Переходим к оплате",
+              "unavailable": "USD checkout отключен.",
+              "unavailableLabel": "Недоступно"
+            },
+            "telegramStars": {
+              "caption": "STARS",
+              "priceLabel": "Soon",
+              "note": "Оплата через Stars в Telegram",
+              "unavailableLabel": "Скоро"
+            },
+            "yookassa": {
+              "caption": "RUB",
+              "priceLabel": "Soon",
+              "note": "Резервный способ оплаты в рублях",
+              "cta": "Оплатить через YooKassa",
+              "loadingLabel": "Готовим оплату",
+              "redirectingLabel": "Переходим к оплате",
+              "unavailableLabel": "Скоро"
+            }
+          }
+        }
+      },
+      "panel": {
+        "accessMode": "Режим покупки",
+        "newLicense": "Новый ключ",
+        "topupLicense": "Пополнить ключ",
+        "amountSelector": "Сумма",
+        "topupInputPlaceholder": "APAN-XXXX-XXXX-XXXX",
+        "topupButtonFallback": "Пополнить",
+        "topupKeyRequired": "Введите APAN-ключ",
+        "topupKeyInvalid": "Проверьте формат APAN-ключа",
+        "topupSessionFailed": "Не удалось подготовить оплату",
+        "topupAmountUnavailable": "Для этого ключа выберите сумму не больше остатка до lifetime",
+        "balanceIdle": "Введите APAN-ключ, чтобы проверить баланс.",
+        "balanceLoading": "Проверяем баланс ключа...",
+        "balanceRequired": "Дождитесь проверки баланса ключа.",
+        "balanceLabel": "Баланс ключа",
+        "balanceLifetime": "Ключ уже lifetime",
+        "balanceErrors": {
+          "invalid_license": "Проверьте формат APAN-ключа.",
+          "license_not_found": "APAN-ключ не найден.",
+          "product_mismatch": "Этот ключ не относится к AEGA Panel.",
+          "license_blocked": "Этот APAN-ключ заблокирован.",
+          "already_lifetime": "Ключ уже lifetime.",
+          "topup_exceeds_remaining": "Сумма больше остатка до lifetime.",
+          "balance_unavailable": "Не удалось проверить баланс ключа."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "Modals": {
+    "Products": {
+      "yt-pack": {
+        "title": "YOUTUBE PACK",
+        "subtitle": "78 ausgewählte Presets für schnelleres Editing.",
+        "description": "Eine Preset-Sammlung, die über Jahre professioneller Arbeit aufgebaut wurde. Ideal für YouTube-Content, Reels und dynamische Edits.",
+        "price": "1.90 USD",
+        "sections": [
+          {
+            "title": "Wichtige Features",
+            "items": [
+              "78 Presets: Transitions, Color Treatment und Effekte.",
+              "Spart Zeit, weil wiederkehrende Schritte in jedem Projekt automatisiert werden.",
+              "Passt zu Vlogs, Gaming-Content und Tutorial-Edits."
+            ]
+          },
+          {
+            "title": "Voraussetzungen",
+            "items": [
+              "Benötigte Plugins: BCC, Sapphire, Magic Bullet Looks, Twitch."
+            ]
+          }
+        ],
+        "cta": "JETZT KAUFEN"
+      },
+      "edit-pack": {
+        "title": "EDITING PACK VOL.1",
+        "subtitle": "80 Profi-Presets für AMV- und Edit-Workflows.",
+        "description": "Ein Komplettpaket für kreatives Editing. Enthält alles, was du für druckvolle Transitions und einen stärkeren visuellen Flow brauchst.",
+        "price": "1.90 USD",
+        "sections": [
+          {
+            "title": "Enthalten",
+            "items": [
+              "80 Presets: Shakes, Twixtor-Slowdowns, Color Treatment und Transitions.",
+              "Alles dabei: benötigte Plugins sind für einen leichteren Start enthalten.",
+              "Sofort einsatzbereit: Preset per Drag-and-Drop auf die Ebene ziehen."
+            ]
+          }
+        ],
+        "cta": "JETZT KAUFEN"
+      },
+      "sfx-pack": {
+        "title": "SFX LIBRARY VOL.1",
+        "subtitle": "229 hochwertige Soundeffekte.",
+        "description": "Verschwende keine Zeit mehr mit der Suche nach dem richtigen Sound. Diese Library enthält Audio-Assets, die bereits in kommerziellen Projekten getestet wurden.",
+        "price": "1.90 USD",
+        "sections": [
+          {
+            "title": "Highlights",
+            "items": [
+              "229 Sounds: Whooshes, Hits, Glitches und Atmos.",
+              "Saubere Pro-Qualität, direkt bereit für Produktionsarbeit.",
+              "Klare Struktur für schnellere Suche."
+            ]
+          }
+        ],
+        "cta": "JETZT KAUFEN"
+      },
+      "presets-bundle": {
+        "title": "ALLE PRESETS IN EINEM BUNDLE",
+        "subtitle": "YT Pack + EDIT Pack + SFX Library",
+        "description": "Ein Bundle aus drei Packs gleichzeitig: Presets für YouTube, das Edit Pack und die SFX Library. Nach der Zahlung bekommst du Zugriff auf alle drei Materialien.",
+        "price": "5.90 USD",
+        "sections": [
+          {
+            "title": "Enthalten",
+            "items": [
+              "Alterega YT Pack",
+              "Alterega EDIT Pack",
+              "SFX Library"
+            ]
+          }
+        ],
+        "cta": "BUNDLE KAUFEN"
+      },
+      "aegacut": {
+        "title": "AEGACUT",
+        "subtitle": "Rohschnitt für Sprache in Minuten statt in Stunden.",
+        "description": "AEGACut beschleunigt die erste Phase des Talking-Head-Editings: Es findet Pausen, Dead Air, Füllwörter, Wiederholungen und schwache Takes, damit du schnell einen sauberen Rohschnitt aufbauen kannst. In Premiere Pro läuft es im Panel, und für DaVinci, FCP und CapCut gibt es einen Desktop-Flow mit derselben Cleanup-Logik.",
+        "price": "ab 3.90 USD",
+        "sections": [
+          {
+            "title": "Was es macht",
+            "items": [
+              "Entfernt Pausen, Dead Air, Füllwörter, Wiederholungen und schwache Takes.",
+              "Arbeitet mit Source Clips, Work Area und Track Scope, wenn nicht die ganze Timeline bereinigt werden muss.",
+              "Gibt dir einen schnellen Start mit fertigen Presets statt manueller Säuberung.",
+              "Erweitert den Rohschnitt mit Tools wie Censor, Audio-Transitions, Untertiteln und Smart Markern."
+            ]
+          },
+          {
+            "title": "Warum es sicher ist",
+            "items": [
+              "Lokale Verarbeitung ohne Cloud-Pipeline.",
+              "Backup vor Apply und Kontrolle über den Verarbeitungsbereich.",
+              "Passt zu Multi-Track- und Multicam-Projekten.",
+              "Ein Produktweg: Plugin in Premiere Pro und Desktop für externe NLEs."
+            ]
+          }
+        ],
+        "cta": "LIZENZ HOLEN",
+        "ctaSecondary": "LIZENZ VERLÄNGERN"
+      },
+      "aegasync": {
+        "title": "AEGA SYNC",
+        "subtitle": "Hält die Projektstruktur mit dem Dateisystem synchron. Neue Dateien, Ordner und Umbenennungen ohne manuelle Kontrolle.",
+        "trialNote": "Offener Beta-Test",
+        "platformNote": "Für Windows",
+        "description": "AEGA Sync ist ein Sync-Tool für Premiere Pro und After Effects. Du wählst ein Arbeitsverzeichnis, klickst auf Start, und Änderungen im Dateisystem werden automatisch ins Projekt übernommen: Medienimport, Ordnererstellung, verschachtelte Ordnerstruktur, Löschungen und Umbenennungen. Bereits vorhandene Medien werden nicht erneut importiert.",
+        "trialDownloadLabel": "BALD",
+        "trialDownloadUrl": null,
+        "downloadLabel": "Herunterladen",
+        "purchaseFootnote": "Das Plugin wird dauerhaft gekauft und umfasst alle zukuenftigen Updates.",
+        "price": "ab 10.90 USD",
+        "sections": [
+          {
+            "title": "Was es macht",
+            "items": [
+              "Importiert neue Mediendateien aus einem Watch-Ordner automatisch ins Projekt.",
+              "Behält die verschachtelte Ordnerstruktur aus dem Explorer bei.",
+              "Erkennt Löschungen und Umbenennungen von Dateien und Ordnern und aktualisiert das Projekt automatisch.",
+              "Unterstützt mehrere Watch-Verzeichnisse mit getrennter Mediengruppierung pro Ordner.",
+              "Erstellt eine fertige Ordnerstruktur auf dem Datenträger aus einer Standardvorlage oder einem eigenen Preset."
+            ]
+          },
+          {
+            "title": "Warum es praktisch ist",
+            "items": [
+              "Das Projekt ist von Anfang an organisiert, ohne Ordner von Hand anzulegen.",
+              "Wenn neues Material dazukommt, wird die Struktur automatisch aktualisiert, ohne dass du manuell nachpflegen musst.",
+              "Eigene Ordnervorlagen lassen sich als Presets speichern und in einem Klick auf neue Projekte anwenden.",
+              "Favoriten und zuletzt genutzte Verzeichnisse machen den Wechsel zwischen Arbeitsordnern schneller."
+            ]
+          }
+        ],
+        "purchaseOptions": [
+          {
+            "title": "Premiere Pro",
+            "badge": "Pr",
+            "checkoutProductCode": "aegasync_premiere",
+            "price": "10.90 USD",
+            "cta": "Premiere kaufen",
+            "description": "AEGA Sync für Premiere Pro. Lebenslange Lizenz."
+          },
+          {
+            "title": "After Effects",
+            "badge": "Ae",
+            "checkoutProductCode": "aegasync_aftereffects",
+            "price": "10.90 USD",
+            "cta": "After Effects kaufen",
+            "description": "AEGA Sync für After Effects. Lebenslange Lizenz."
+          },
+          {
+            "title": "Premiere Pro + After Effects",
+            "badge": "Pr + Ae",
+            "checkoutProductCode": "aegasync_bundle",
+            "price": "15.90 USD",
+            "cta": "Bundle kaufen",
+            "description": "Beide Versionen in einem Kauf. Ein Schlüssel funktioniert in Premiere Pro und After Effects. Lebenslang."
+          }
+        ],
+        "cta": "KAUFEN"
+      },
+      "warp-edit": {
+        "title": "WARP EDIT PROJECT",
+        "subtitle": "Komplette After-Effects-Projektdatei (2025).",
+        "description": "Ein vollständiger Breakdown des professionellen Warp-Edit-Videos. Du bekommst Zugriff auf die Projektdatei, den Effekt-Stack und die Transition-Techniken.",
+        "sections": [
+          {
+            "title": "Enthalten",
+            "items": [
+              "Komplette .aep-Projektdatei.",
+              "Quellmaterialien und Assets."
+            ]
+          }
+        ],
+        "cta": "ARCHIV HERUNTERLADEN"
+      },
+      "kjhon-edit": {
+        "title": "KJHON EDIT PROJECT",
+        "subtitle": "Projekt-Breakdown und Assets.",
+        "description": "Ein genauerer Blick auf den KJHON-Editing-Stil. Analysiere Timeline, Key Shots und Effekt-Kombinationen aus dem vollständigen Video-Breakdown.",
+        "sections": [
+          {
+            "title": "Enthalten",
+            "items": [
+              "After-Effects-Projektdatei.",
+              "Mediendateien.",
+              "Animations-Presets."
+            ]
+          }
+        ],
+        "cta": "ARCHIV HERUNTERLADEN"
+      },
+      "morph-edit": {
+        "title": "MORPH EDIT PROJECT",
+        "subtitle": "Projektdatei mit nahtlosen Morph-Transitions.",
+        "description": "Die originale Projektdatei aus dem Tutorial zu Morph-Transitions. Nützlich, um fortgeschrittenes Masking und flüssige Transition-Stile zu studieren.",
+        "cta": "ARCHIV HERUNTERLADEN"
+      },
+      "panel": {
+        "title": "AEGA PANEL",
+        "subtitle": "Automatische Marker und beatgenaue Clip-Verteilung mit einem Klick.",
+        "trialNote": "3 Tage Testphase",
+        "platformNote": "Fuer Windows",
+        "heroYoutubeVideoId": "W5wkGT9V_4Y",
+        "description": "AEGA Panel ist ein CEP-Plugin fuer Adobe After Effects, ausgerichtet auf Schnitt zu Musik: AMV, Edits und Clips mit harter Bindung an den Beat. Das Panel nimmt das ausgewaehlte Audio in der aktiven Komposition, setzt Marker auf Beats und gibt Werkzeuge, um Clips schnell zu verteilen und Ebenen an den richtigen Beat anzupassen, ohne manuelles Abhoeren und Punktsetzen.",
+        "sections": [
+          {
+            "title": "Was es macht",
+            "items": [
+              "Analysiert die Audioebene und erstellt nummerierte Kompositionsmarker aus erkannten Beats.",
+              "Unterstuetzt Work Area, sodass nur der ausgewaehlte Bereich statt der ganzen Komposition verarbeitet wird.",
+              "Legt Footage auf Marker und passt die Clipdauer genau zwischen Markern an.",
+              "Verschiebt den Out Point der ausgewaehlten Ebene zum naechsten Marker ohne manuelles Scrubbing.",
+              "Arbeitet mit Plugin-Markern und mit eigenen manuell gesetzten Markern.",
+              "Entfernt ueberfluessige Marker schnell nach Nummern, ohne die restlichen Marker zu beruehren."
+            ]
+          },
+          {
+            "title": "Warum es den Schnitt beschleunigt",
+            "items": [
+              "Marker werden automatisch gesetzt: aktuelle Messungen zeigen 85%+ Genauigkeit, der Rest wird manuell korrigiert.",
+              "Clips auf Marker zu legen dauert Sekunden, weil nicht jeder Clip einzeln platziert wird.",
+              "Aenderungen an Markern lassen sich in einem Klick sofort auf Clips uebertragen."
+            ]
+          }
+        ],
+        "trialDownloadLabel": null,
+        "trialDownloadUrl": null,
+        "downloadLabel": "Herunterladen",
+        "downloadOptions": [
+          {
+            "label": ".exe Installer",
+            "url": null,
+            "badge": "Windows",
+            "description": "Richtet das Plugin automatisch ein. Hinweis: Windows kann vor einem nicht signierten Plugin warnen: Klicken Sie auf \"Weitere Informationen\" und dann auf \"Trotzdem ausfuehren\"."
+          },
+          {
+            "label": ".zip Archiv",
+            "url": null,
+            "badge": "ZIP",
+            "description": "Erlaubt eine transparente manuelle Installation und vermeidet Windows-Sicherheitswarnungen. Die Installationsanleitung liegt dem Archiv bei.",
+            "verificationLabel": "VirusTotal-Pruefung des Archivs",
+            "verificationUrl": null,
+            "verificationImageSrc": "/aegapanel_virustotal_2_0_0.png"
+          }
+        ],
+        "purchaseFootnote": "Zahlungen auf den Schluessel werden addiert. Sobald der Stand 3000 RUB erreicht, wird der Schluessel dauerhaft.",
+        "price": "ab 5.90 USD",
+        "cta": "Kaufen",
+        "ctaSecondary": "APAN-Schluessel aufladen",
+        "ctaSecondaryUrl": null,
+        "purchaseOptions": [
+          {
+            "title": "14 Tage",
+            "badge": "500",
+            "checkoutProductCode": "panel",
+            "term": "p500",
+            "price": "5.90 USD",
+            "cta": "Schluessel erwerben",
+            "description": "Erster Schritt."
+          },
+          {
+            "title": "1 Monat",
+            "badge": "1000",
+            "checkoutProductCode": "panel",
+            "term": "p1000",
+            "price": "12.90 USD",
+            "cta": "Schluessel erwerben",
+            "description": "Verlaengert den Schluessel und bringt ihn naeher an lifetime."
+          },
+          {
+            "title": "45 Tage",
+            "badge": "1500",
+            "checkoutProductCode": "panel",
+            "term": "p1500",
+            "price": "18.90 USD",
+            "cta": "Schluessel erwerben",
+            "description": "Halber Weg zum Kauf des Plugins."
+          },
+          {
+            "title": "2 Monate",
+            "badge": "2000",
+            "checkoutProductCode": "panel",
+            "term": "p2000",
+            "price": "24.90 USD",
+            "cta": "Schluessel erwerben",
+            "description": "Es bleibt weniger als ein Schritt bis lifetime."
+          },
+          {
+            "title": "75 Tage",
+            "badge": "2500",
+            "checkoutProductCode": "panel",
+            "term": "p2500",
+            "price": "30.90 USD",
+            "cta": "Schluessel erwerben",
+            "description": "Der vorletzte Schritt vor lifetime."
+          },
+          {
+            "title": "Dauerhaft",
+            "badge": "3000",
+            "checkoutProductCode": "panel",
+            "term": "p3000",
+            "price": "37.90 USD",
+            "cta": "Dauerhaft erwerben",
+            "description": "Stellt sofort einen dauerhaften APAN-Schluessel aus."
+          }
+        ]
+      }
+    },
+    "Ui": {
+      "closeModal": "Modal schließen",
+      "aegacut": {
+        "accessMode": "Zugriffsmodus",
+        "newLicense": "Neue Lizenz",
+        "renewLicense": "Verlängerung",
+        "renewInputPlaceholder": "ACUT-XXXX-XXXX-XXXX",
+        "renewButtonFallback": "Zugang verlängern",
+        "termSelector": "Zugangsplan",
+        "buyAction": "HOLEN",
+        "renewAction": "VERLÄNGERN",
+        "trialHelper": "Die 7-Tage-Testphase startet im Panel nach der Installation. Der Zugriff umfasst das Premiere-Pro-Plugin und die Desktop-App.",
+        "renewHelper": "Die Verlängerung addiert Zeit zu deiner aktuellen Lizenz, ohne Neuinstallation und ohne Zugriffsverlust.",
+        "renewInputHint": "Verwende deinen aktuellen AEGACut-Schlüssel aus der E-Mail oder aus der vorherigen Lieferung nach der Zahlung.",
+        "renewKeyRequired": "Lizenzschlüssel eingeben",
+        "renewKeyInvalid": "Der Schlüssel muss dem Format ACUT-XXXX-XXXX-XXXX entsprechen",
+        "renewSessionFailed": "Die Zahlung konnte nicht vorbereitet werden. Bitte versuche es erneut.",
+        "effectiveMonthly": "{price} / Monat",
+        "savings": "Spare ~{percent}%",
+        "lifetimeNote": "Lebenslanger Zugriff auf alle zukünftigen Updates und priorisierten Support.",
+        "badges": {
+          "m1": "START",
+          "m3": "BASIS",
+          "m6": "OPTIMUM",
+          "m12": "MAXIMALER WERT"
+        },
+        "suffixLabels": {
+          "m1": "/ Monat",
+          "m3": "/ 3 Monate",
+          "m6": "/ 6 Monate",
+          "m12": "/ 12 Monate",
+          "lifetime": "/ lebenslang"
+        },
+        "titles": {
+          "m1": "1 Monat",
+          "m3": "3 Monate",
+          "m6": "6 Monate",
+          "m12": "12 Monate",
+          "lifetime": "Lebenslang"
+        },
+        "shortLabels": {
+          "m1": "1 Mon",
+          "m3": "3 Mon",
+          "m6": "6 Mon",
+          "m12": "12 Mon",
+          "lifetime": "LIFETIME"
+        },
+        "captions": {
+          "single": "Monat",
+          "multi": "Monate"
+        },
+        "checkout": {
+          "eyebrow": "AEGACut Checkout",
+          "title": "Zahlungsanbieter wählen",
+          "back": "Zurück zur Website",
+          "emailLabel": "E-Mail",
+          "emailPlaceholder": "name@example.com",
+          "emailError": "Gib eine gültige E-Mail an",
+          "providerError": "localProviderB.top konnte nicht geöffnet werden. Versuche es mit einer anderen E-Mail.",
+          "providers": {
+            "localProviderA": {
+              "caption": "RUB",
+              "note": "Primäre Zahlungsmethode in Rubel",
+              "cta": "Mit localProviderA bezahlen"
+            },
+            "localProviderB": {
+              "caption": "USD / EUR",
+              "note": "Internationaler Checkout über localProviderB.top",
+              "loadingLabel": "Checkout wird vorbereitet",
+              "redirectingLabel": "Weiterleitung zum Checkout",
+              "cta": "Mit localProviderB.top bezahlen",
+              "unavailable": "USD-Checkout ist deaktiviert.",
+              "unavailableLabel": "Nicht verfügbar"
+            },
+            "telegramStars": {
+              "caption": "STARS",
+              "priceLabel": "Bald",
+              "note": "Mit Telegram Stars bezahlen",
+              "unavailableLabel": "Bald"
+            },
+            "yookassa": {
+              "caption": "RUB",
+              "priceLabel": "Bald",
+              "note": "Reserve-Zahlungsmethode in Rubel",
+              "cta": "Mit YooKassa bezahlen",
+              "loadingLabel": "Checkout wird vorbereitet",
+              "redirectingLabel": "Weiterleitung zum Checkout",
+              "unavailableLabel": "Bald"
+            }
+          }
+        }
+      },
+      "panel": {
+        "accessMode": "Kaufmodus",
+        "newLicense": "Neuer Schluessel",
+        "topupLicense": "Schluessel aufladen",
+        "amountSelector": "Betrag",
+        "topupInputPlaceholder": "APAN-XXXX-XXXX-XXXX",
+        "topupButtonFallback": "Aufladen",
+        "topupKeyRequired": "APAN-Schluessel eingeben",
+        "topupKeyInvalid": "APAN-Schluesselformat pruefen",
+        "topupSessionFailed": "Zahlung konnte nicht vorbereitet werden",
+        "topupAmountUnavailable": "Waehlen Sie einen Betrag, der nicht hoeher als der Rest bis lifetime ist",
+        "balanceIdle": "APAN-Schluessel eingeben, um den Stand zu pruefen.",
+        "balanceLoading": "Schluesselstand wird geprueft...",
+        "balanceRequired": "Warten Sie, bis der Schluesselstand geprueft ist.",
+        "balanceLabel": "Schluesselstand",
+        "balanceLifetime": "Der Schluessel ist bereits lifetime",
+        "balanceErrors": {
+          "invalid_license": "APAN-Schluesselformat pruefen.",
+          "license_not_found": "APAN-Schluessel nicht gefunden.",
+          "product_mismatch": "Dieser Schluessel gehoert nicht zu AEGA Panel.",
+          "license_blocked": "Dieser APAN-Schluessel ist gesperrt.",
+          "already_lifetime": "Der Schluessel ist bereits lifetime.",
+          "topup_exceeds_remaining": "Der Betrag ist hoeher als der Rest bis lifetime.",
+          "balance_unavailable": "Schluesselstand konnte nicht geprueft werden."
+        }
+      }
+    }
+  }
+}

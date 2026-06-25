@@ -1,0 +1,434 @@
+{
+  "Modals": {
+    "Products": {
+      "yt-pack": {
+        "title": "YOUTUBE PACK",
+        "subtitle": "78 handpicked presets for faster editing.",
+        "description": "A preset collection built over years of professional work. Ideal for YouTube content, reels and energetic edits.",
+        "price": "1.90 USD",
+        "sections": [
+          {
+            "title": "Key features",
+            "items": [
+              "78 presets: transitions, color treatment and effects.",
+              "Saves time by automating repetitive steps in every project.",
+              "Fits vlogs, gaming content and tutorial-style edits."
+            ]
+          },
+          {
+            "title": "Requirements",
+            "items": [
+              "Required plugins: BCC, Sapphire, Magic Bullet Looks, Twitch."
+            ]
+          }
+        ],
+        "cta": "BUY NOW"
+      },
+      "edit-pack": {
+        "title": "EDITING PACK VOL.1",
+        "subtitle": "80 pro presets for AMV and edit workflows.",
+        "description": "An all-in preset pack for creative editing. Includes everything needed to build punchy transitions and a stronger visual flow.",
+        "price": "1.90 USD",
+        "sections": [
+          {
+            "title": "Inside",
+            "items": [
+              "80 presets: shakes, Twixtor slowdowns, color treatment and transitions.",
+              "Everything included: required plugins are bundled for an easier start.",
+              "Ready for work: drag and drop the preset on the layer."
+            ]
+          }
+        ],
+        "cta": "BUY NOW"
+      },
+      "sfx-pack": {
+        "title": "SFX LIBRARY VOL.1",
+        "subtitle": "229 high-quality sound effects.",
+        "description": "Stop wasting time searching for the right sound. This library contains audio assets already tested in commercial projects.",
+        "price": "1.90 USD",
+        "sections": [
+          {
+            "title": "Highlights",
+            "items": [
+              "229 sounds: whooshes, hits, glitches and atmospheres.",
+              "Pro-quality clean sound, ready for production work.",
+              "Organized structure for faster search."
+            ]
+          }
+        ],
+        "cta": "BUY NOW"
+      },
+      "presets-bundle": {
+        "title": "ALL PRESETS IN ONE BUNDLE",
+        "subtitle": "YT Pack + EDIT Pack + SFX Library",
+        "description": "A bundle of three packs at once: presets for YouTube, the edit pack and the SFX library. After payment you get access to all three materials.",
+        "price": "5.90 USD",
+        "sections": [
+          {
+            "title": "Included",
+            "items": [
+              "Alterega YT Pack",
+              "Alterega EDIT Pack",
+              "SFX Library"
+            ]
+          }
+        ],
+        "cta": "BUY BUNDLE"
+      },
+      "aegacut": {
+        "title": "AEGACUT",
+        "subtitle": "First-draft speech editing in minutes instead of hours.",
+        "description": "AEGACut speeds up the first stage of talking-head editing: it finds pauses, dead air, filler words, repeats and weak takes so you can assemble a clean first draft quickly. In Premiere Pro it runs inside the panel, and for DaVinci, FCP and CapCut there is a Desktop flow built on the same cleanup logic.",
+        "price": "from 3.90 USD",
+        "sections": [
+          {
+            "title": "What it does",
+            "items": [
+              "Removes pauses, dead air, filler words, repeats and weak takes.",
+              "Works with Source Clips, Work Area and Track Scope when you do not need to clean the whole timeline.",
+              "Gives you a fast start with ready presets instead of manual cleanup.",
+              "Extends the first draft with tools like censor, audio transitions, subtitles and smart markers."
+            ]
+          },
+          {
+            "title": "Why it is safe",
+            "items": [
+              "Local processing without a cloud pipeline.",
+              "Backup before Apply and control over the processing scope.",
+              "Fits multi-track and multicam projects.",
+              "One product route: Plugin inside Premiere Pro and Desktop for external NLEs."
+            ]
+          }
+        ],
+        "cta": "GET LICENSE",
+        "ctaSecondary": "RENEW LICENSE"
+      },
+      "aegasync": {
+        "title": "AEGA SYNC",
+        "subtitle": "Keeps the project structure in sync with the disk. New files, folders, and renames without manual control.",
+        "trialNote": "Open beta testing",
+        "platformNote": "Windows only",
+        "description": "AEGA Sync is a sync utility for Premiere Pro and After Effects. You choose a working directory, press Start, and disk changes are reflected in the project automatically: media import, folder creation, nested folder structure, deletion, and renaming. If media has already been added, it will not be imported again.",
+        "trialDownloadLabel": "SOON",
+        "trialDownloadUrl": null,
+        "downloadLabel": "Download",
+        "purchaseFootnote": "The plugin is purchased forever and includes all future updates.",
+        "price": "from 10.90 USD",
+        "sections": [
+          {
+            "title": "What it does",
+            "items": [
+              "Automatically imports new media files from a watch folder into the project.",
+              "Preserves nested folder structure from File Explorer.",
+              "Tracks file and folder deletions as well as renames, and updates the project automatically.",
+              "Supports multiple watch directories with separate media grouping for each one.",
+              "Creates a ready folder structure on disk from a standard template or a custom preset."
+            ]
+          },
+          {
+            "title": "Why it is useful",
+            "items": [
+              "The project starts organized, without creating folders by hand.",
+              "As new material arrives, the structure updates automatically so you do not stop to sync it manually.",
+              "Custom folder templates can be saved as presets and applied to a new project in one click.",
+              "Favorites and recent directories make it faster to switch between working folders."
+            ]
+          }
+        ],
+        "purchaseOptions": [
+          {
+            "title": "Premiere Pro",
+            "badge": "Pr",
+            "checkoutProductCode": "aegasync_premiere",
+            "price": "10.90 USD",
+            "cta": "Buy Premiere",
+            "description": "AEGA Sync for Premiere Pro. Lifetime license."
+          },
+          {
+            "title": "After Effects",
+            "badge": "Ae",
+            "checkoutProductCode": "aegasync_aftereffects",
+            "price": "10.90 USD",
+            "cta": "Buy After Effects",
+            "description": "AEGA Sync for After Effects. Lifetime license."
+          },
+          {
+            "title": "Premiere Pro + After Effects",
+            "badge": "Pr + Ae",
+            "checkoutProductCode": "aegasync_bundle",
+            "price": "15.90 USD",
+            "cta": "Buy Bundle",
+            "description": "Both versions in one purchase. One key works in Premiere Pro and After Effects. Lifetime."
+          }
+        ],
+        "cta": "BUY"
+      },
+      "warp-edit": {
+        "title": "WARP EDIT PROJECT",
+        "subtitle": "Full After Effects project file (2025).",
+        "description": "A full breakdown of the professional Warp Edit video. Get access to the project file, effect stack and transition techniques.",
+        "sections": [
+          {
+            "title": "Included",
+            "items": [
+              "Full .aep project file.",
+              "Source materials and assets."
+            ]
+          }
+        ],
+        "cta": "DOWNLOAD ARCHIVE"
+      },
+      "kjhon-edit": {
+        "title": "KJHON EDIT PROJECT",
+        "subtitle": "Project breakdown and assets.",
+        "description": "A closer look into the KJHON editing style. Study the timeline, key shots and effect combinations from the full video breakdown.",
+        "sections": [
+          {
+            "title": "Included",
+            "items": [
+              "After Effects project file.",
+              "Media files.",
+              "Animation presets."
+            ]
+          }
+        ],
+        "cta": "DOWNLOAD ARCHIVE"
+      },
+      "morph-edit": {
+        "title": "MORPH EDIT PROJECT",
+        "subtitle": "Project file with seamless morph transitions.",
+        "description": "The original project file from the morph transitions tutorial. Useful for studying advanced masking and fluid-style transitions.",
+        "cta": "DOWNLOAD ARCHIVE"
+      },
+      "panel": {
+        "title": "AEGA PANEL",
+        "subtitle": "Automatic markers and beat-locked clip layout in one click.",
+        "trialNote": "3-day trial",
+        "platformNote": "For Windows",
+        "heroYoutubeVideoId": "W5wkGT9V_4Y",
+        "description": "AEGA Panel is a CEP plugin for Adobe After Effects focused on editing to music: AMV, edits, and clips locked tightly to the beat. The panel takes the selected audio in the active composition, places beat markers, and gives you tools to quickly lay out clips and fit layers to the right beat without manually listening and setting points.",
+        "sections": [
+          {
+            "title": "What it does",
+            "items": [
+              "Analyzes the audio layer and creates numbered composition markers from detected beats.",
+              "Supports Work Area, so it processes only the selected range instead of the full composition.",
+              "Lays footage onto markers and fits clip duration precisely between markers.",
+              "Moves the selected layer out point to the next marker without manual scrubbing.",
+              "Works with plugin markers as well as your own manually placed markers.",
+              "Lets you quickly remove extra markers by number without touching the rest."
+            ]
+          },
+          {
+            "title": "Why it speeds up editing",
+            "items": [
+              "Markers are placed automatically: current measurements show 85%+ accuracy, with the rest adjusted manually.",
+              "Laying clips onto markers takes seconds because you do not place every clip separately.",
+              "Any marker changes can be matched by clips instantly in one click."
+            ]
+          }
+        ],
+        "trialDownloadLabel": null,
+        "trialDownloadUrl": null,
+        "downloadLabel": "Download",
+        "downloadOptions": [
+          {
+            "label": ".exe installer",
+            "url": null,
+            "badge": "Windows",
+            "description": "Sets up the plugin automatically. Note: Windows may warn about an unsigned plugin: click \"More info\", then \"Run anyway\"."
+          },
+          {
+            "label": ".zip archive",
+            "url": null,
+            "badge": "ZIP",
+            "description": "Lets you install the plugin manually and transparently while avoiding Windows security warnings. Installation instructions are included in the archive.",
+            "verificationLabel": "VirusTotal archive check",
+            "verificationUrl": null,
+            "verificationImageSrc": "/aegapanel_virustotal_2_0_0.png"
+          }
+        ],
+        "purchaseFootnote": "Payments on the key are accumulated. Once the balance reaches 3000 RUB, the key becomes permanent.",
+        "price": "from 5.90 USD",
+        "cta": "Buy",
+        "ctaSecondary": "Top up APAN key",
+        "ctaSecondaryUrl": null,
+        "purchaseOptions": [
+          {
+            "title": "14 days",
+            "badge": "500",
+            "checkoutProductCode": "panel",
+            "term": "p500",
+            "price": "5.90 USD",
+            "cta": "Purchase key",
+            "description": "First step."
+          },
+          {
+            "title": "1 month",
+            "badge": "1000",
+            "checkoutProductCode": "panel",
+            "term": "p1000",
+            "price": "12.90 USD",
+            "cta": "Purchase key",
+            "description": "Extends the key and moves it closer to lifetime."
+          },
+          {
+            "title": "45 days",
+            "badge": "1500",
+            "checkoutProductCode": "panel",
+            "term": "p1500",
+            "price": "18.90 USD",
+            "cta": "Purchase key",
+            "description": "Halfway to buying out the plugin."
+          },
+          {
+            "title": "2 months",
+            "badge": "2000",
+            "checkoutProductCode": "panel",
+            "term": "p2000",
+            "price": "24.90 USD",
+            "cta": "Purchase key",
+            "description": "Leaves less than one step to lifetime."
+          },
+          {
+            "title": "75 days",
+            "badge": "2500",
+            "checkoutProductCode": "panel",
+            "term": "p2500",
+            "price": "30.90 USD",
+            "cta": "Purchase key",
+            "description": "The pre-final step before lifetime."
+          },
+          {
+            "title": "Forever",
+            "badge": "3000",
+            "checkoutProductCode": "panel",
+            "term": "p3000",
+            "price": "37.90 USD",
+            "cta": "Purchase forever",
+            "description": "Immediately issues a permanent APAN key."
+          }
+        ]
+      }
+    },
+    "Ui": {
+      "closeModal": "Close modal",
+      "aegacut": {
+        "accessMode": "Access mode",
+        "newLicense": "New license",
+        "renewLicense": "Renewal",
+        "renewInputPlaceholder": "ACUT-XXXX-XXXX-XXXX",
+        "renewButtonFallback": "Renew access",
+        "termSelector": "Access plan",
+        "buyAction": "GET",
+        "renewAction": "RENEW",
+        "trialHelper": "The 7-day trial starts inside the panel after installation. Access includes the Premiere Pro plugin and the Desktop app.",
+        "renewHelper": "Renewal adds time to your current license without reinstalling and without losing access.",
+        "renewInputHint": "Use your current AEGACut key from the email or from the previous delivery after payment.",
+        "renewKeyRequired": "Enter the license key",
+        "renewKeyInvalid": "The key must match ACUT-XXXX-XXXX-XXXX",
+        "renewSessionFailed": "Could not prepare the payment. Please try again.",
+        "effectiveMonthly": "{price} / month",
+        "savings": "Save ~{percent}%",
+        "lifetimeNote": "Lifetime access to all future updates and priority support.",
+        "badges": {
+          "m1": "START",
+          "m3": "BASE",
+          "m6": "OPTIMUM",
+          "m12": "MAX VALUE"
+        },
+        "suffixLabels": {
+          "m1": "/ month",
+          "m3": "/ 3 months",
+          "m6": "/ 6 months",
+          "m12": "/ 12 months",
+          "lifetime": "/ lifetime"
+        },
+        "titles": {
+          "m1": "1 month",
+          "m3": "3 months",
+          "m6": "6 months",
+          "m12": "12 months",
+          "lifetime": "Lifetime"
+        },
+        "shortLabels": {
+          "m1": "1 mo",
+          "m3": "3 mo",
+          "m6": "6 mo",
+          "m12": "12 mo",
+          "lifetime": "LIFETIME"
+        },
+        "captions": {
+          "single": "month",
+          "multi": "months"
+        },
+        "checkout": {
+          "eyebrow": "AEGACut Checkout",
+          "title": "Choose a payment provider",
+          "back": "Back to site",
+          "emailLabel": "Email",
+          "emailPlaceholder": "name@example.com",
+          "emailError": "Enter a valid email",
+          "providerError": "Could not open localProviderB.top. Try a different email.",
+          "providers": {
+            "localProviderA": {
+              "caption": "RUB",
+              "note": "Primary ruble payment method",
+              "cta": "Pay with localProviderA"
+            },
+            "localProviderB": {
+              "caption": "USD / EUR",
+              "note": "International checkout via localProviderB.top",
+              "cta": "Pay with localProviderB.top",
+              "loadingLabel": "Preparing checkout",
+              "redirectingLabel": "Redirecting to checkout",
+              "unavailable": "USD checkout is disabled.",
+              "unavailableLabel": "Unavailable"
+            },
+            "telegramStars": {
+              "caption": "STARS",
+              "priceLabel": "Soon",
+              "note": "Pay with Telegram Stars",
+              "unavailableLabel": "Soon"
+            },
+            "yookassa": {
+              "caption": "RUB",
+              "priceLabel": "Soon",
+              "note": "Backup ruble payment method",
+              "cta": "Pay with YooKassa",
+              "loadingLabel": "Preparing checkout",
+              "redirectingLabel": "Redirecting to checkout",
+              "unavailableLabel": "Soon"
+            }
+          }
+        }
+      },
+      "panel": {
+        "accessMode": "Purchase mode",
+        "newLicense": "New key",
+        "topupLicense": "Top up key",
+        "amountSelector": "Amount",
+        "topupInputPlaceholder": "APAN-XXXX-XXXX-XXXX",
+        "topupButtonFallback": "Top up",
+        "topupKeyRequired": "Enter an APAN key",
+        "topupKeyInvalid": "Check the APAN key format",
+        "topupSessionFailed": "Could not prepare the payment",
+        "topupAmountUnavailable": "Choose an amount no higher than the remaining lifetime balance",
+        "balanceIdle": "Enter an APAN key to check its balance.",
+        "balanceLoading": "Checking key balance...",
+        "balanceRequired": "Wait until the key balance is checked.",
+        "balanceLabel": "Key balance",
+        "balanceLifetime": "The key is already lifetime",
+        "balanceErrors": {
+          "invalid_license": "Check the APAN key format.",
+          "license_not_found": "APAN key not found.",
+          "product_mismatch": "This key does not belong to AEGA Panel.",
+          "license_blocked": "This APAN key is blocked.",
+          "already_lifetime": "The key is already lifetime.",
+          "topup_exceeds_remaining": "The amount is higher than the remaining lifetime balance.",
+          "balance_unavailable": "Could not check the key balance."
+        }
+      }
+    }
+  }
+}
